@@ -768,3 +768,135 @@ ModuleNotFoundError: No module named 'kubernetes'
 [2026-04-09T17:23:30.194+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:23:30.194+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
 [2026-04-09T17:23:30.194+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
 [2026-04-09T17:23:30.204+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2026-04-09T17:24:38.009+0530] {processor.py:157} INFO - Started process (PID=7904) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:24:38.011+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:24:38.012+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:24:38.012+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:24:38.017+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:24:38.015+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:24:38.018+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:24:38.017+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:24:38.018+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:24:38.037+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.033 seconds
+[2026-04-09T17:25:30.197+0530] {processor.py:157} INFO - Started process (PID=8010) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:25:30.205+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:25:30.206+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:25:30.205+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:25:30.208+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:25:30.208+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:25:30.209+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:25:30.209+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:25:30.209+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:25:30.216+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.021 seconds
+[2026-04-09T17:26:44.696+0530] {processor.py:157} INFO - Started process (PID=8139) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:26:44.702+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:26:44.705+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:26:44.703+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:26:44.718+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:26:44.715+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:26:44.720+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:26:44.719+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:26:44.721+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:26:44.764+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.079 seconds
+[2026-04-09T17:27:40.243+0530] {processor.py:157} INFO - Started process (PID=8203) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:27:40.253+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:27:40.256+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:27:40.255+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:27:40.267+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:27:40.265+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:27:40.267+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:27:40.267+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:27:40.268+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:27:40.299+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.068 seconds
+[2026-04-09T17:28:44.645+0530] {processor.py:157} INFO - Started process (PID=8265) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:28:44.648+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:28:44.649+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:28:44.649+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:28:44.655+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:28:44.654+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:28:44.655+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:28:44.655+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:28:44.656+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:28:44.674+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.034 seconds
+[2026-04-09T17:29:34.462+0530] {processor.py:157} INFO - Started process (PID=8329) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:29:34.463+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:29:34.464+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:29:34.464+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:29:34.467+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:29:34.466+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:29:34.467+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:29:34.467+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:29:34.467+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:29:34.479+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.019 seconds
+[2026-04-09T17:30:43.873+0530] {processor.py:157} INFO - Started process (PID=8419) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:30:43.881+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:30:43.882+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:30:43.882+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:30:43.886+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:30:43.885+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:30:43.886+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:30:43.886+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:30:43.887+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:30:43.899+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.031 seconds
+[2026-04-09T17:31:56.157+0530] {processor.py:157} INFO - Started process (PID=8502) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:31:56.164+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:31:56.165+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:31:56.165+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:31:56.168+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:31:56.167+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:31:56.168+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:31:56.168+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:31:56.168+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:31:56.176+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.021 seconds
+[2026-04-09T17:33:04.379+0530] {processor.py:157} INFO - Started process (PID=8643) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:33:04.387+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:33:04.389+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:33:04.389+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:33:04.394+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:33:04.393+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:33:04.395+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:33:04.394+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:33:04.395+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:33:04.412+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2026-04-09T17:34:02.174+0530] {processor.py:157} INFO - Started process (PID=8716) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:34:02.176+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:34:02.177+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:34:02.177+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:34:02.181+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:34:02.181+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:34:02.181+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:34:02.181+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:34:02.182+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:34:02.192+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2026-04-09T17:35:10.374+0530] {processor.py:157} INFO - Started process (PID=8796) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:35:10.376+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:35:10.376+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:35:10.376+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:35:10.380+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:35:10.379+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:35:10.380+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:35:10.380+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:35:10.381+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:35:10.393+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2026-04-09T17:36:09.265+0530] {processor.py:157} INFO - Started process (PID=8881) to work on /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:36:09.272+0530] {processor.py:829} INFO - Processing file /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-04-09T17:36:09.273+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:36:09.273+0530] {dagbag.py:539} INFO - Filling up the DagBag from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:36:09.276+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:36:09.276+0530] {example_local_kubernetes_executor.py:39} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-04-09T17:36:09.277+0530] {logging_mixin.py:151} INFO - [2026-04-09T17:36:09.277+0530] {example_local_kubernetes_executor.py:40} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-04-09T17:36:09.277+0530] {processor.py:841} WARNING - No viable dags retrieved from /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-04-09T17:36:09.288+0530] {processor.py:179} INFO - Processing /home/chikki2999/qapita-etl-pipeline/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
